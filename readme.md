@@ -51,6 +51,7 @@ Feature flags (also called feature toggles) decouple deployment from release. Th
 - [Molasses](https://www.molasses.app) - Feature flags and A/B testing service for backend and mobile apps.
 - [Prefab](https://prefab.cloud) - Feature flags, dynamic log levels, and remote config as a service.
 - [Flagship](https://flagship.io) - Feature management and experimentation platform for web and mobile.
+- [Rayaflow](https://rayaflow.mokhaledd12.workers.dev/?utm_source=awesome_ff) - Hosted feature flag service with a one-line browser SDK, staging-to-production promotion, and a kill switch that evaluates at the edge. Free tier; also self-hostable from its GitHub release.
 
 ### Open Source (Self-Hosted)
 
